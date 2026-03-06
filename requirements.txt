@@ -1,0 +1,10 @@
+pandas
+openpyxl
+psycopg2-binary
+pgvector
+openai
+streamlit
+python-dotenv
+google-adk>=1.26.0
+litellm>=1.82.0
+plotly
